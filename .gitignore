@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+htmlcov/
+coverage.xml
+*.egg-info/
+
+# Virtual environments
+venv/
+.env/
+
+# Datasets (large files — do NOT commit)
+outputs/wesad_features.parquet
+outputs/studentlife_features.parquet
+WESAD/
+dataset_rds/
+
+# Trained model binaries
+outputs/models/*.joblib
+outputs/models/*.pt
+outputs/models/*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
